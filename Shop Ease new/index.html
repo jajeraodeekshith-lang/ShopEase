@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- NAVBAR -->
+
+        <nav>
+
+        <div class="logo">🛒 <a href="index.html">ShopEase</a></div>
+        <div class="nav-search">
+            <input type="text" placeholder="Search products..." id="searchInput">
+            <button onclick="window.location.href='products.html?search=' + document.getElementById('searchInput').value"><i class="fa fa-search"></i></button>
+        </div>
+
+        <div class="nav-right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">🛒 Cart</a></li>
+            </ul>
+
+            <a href="products.html" class="shop-btn">Shop Now</a>
+            <a href="login.html" class="shop-btn">Login</a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="hero">
+
+        <div class="slide active">
+
+            <img
+                src="https://cdn.prod.website-files.com/681c03588e35f97c74427cad/683e2b2599f9828936de0027_how-men-and-women-shop.webp">
+
+            <div class="hero-text">
+                <h1>Men & Women Fashion</h1>
+                <p>Latest Trending Styles</p>
+                <a href="products.html">Shop Now</a>
+            </div>
+
+        </div>
+
+        <div class="slide">
+
+            <img
+                src="https://img.freepik.com/free-photo/trendy-stylish-woman-rejoicing-with-sales-shopping-time-isolated-pink-wearing-casual-outfit_273443-4585.jpg">
+
+            <div class="hero-text">
+                <h1>New Season Collection</h1>
+                <p>Trendy Styles For Everyone</p>
+                <a href="products.html">Explore</a>
+            </div>
+
+        </div>
+
+        <div class="slide">
+
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b">
+
+            <div class="hero-text">
+                <h1>Big Fashion Sale</h1>
+                <p>Up To 50% Off</p>
+                <a href="products.html">Shop Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ANIMATED SALE BANNERS -->
+    <section class="promo-banners">
+        <div class="promo-banner promo-left">
+            <div class="promo-content">
+                <h2>FLASH SALE!</h2>
+                <p>Up to 60% Off All Electronics</p>
+                <div class="badge">Limited Time</div>
+            </div>
+        </div>
+        <div class="promo-banner promo-right">
+            <div class="promo-content">
+                <h2>SPRING COLLECTION</h2>
+                <p>Buy 1 Get 1 Free on Select Fashion</p>
+                <a href="products.html?filter=fashion" class="promo-btn">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY CARDS -->
+    <div class="title">
+        <h2>Shop By Category</h2>
+    </div>
+    <section class="categories">
+
+        <div class="category-container">
+
+            <div class="category-card" onclick="window.location.href='products.html?filter=electronics'"
+                style="cursor: pointer;">
+                <div class="emoji">📱</div>
+                <h3>Electronics</h3>
+                <p>Phones, Gadgets & Devices</p>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='products.html?filter=fashion'"
+                style="cursor: pointer;">
+                <div class="emoji">👕</div>
+                <h3>Fashion</h3>
+                <p>Men & Women Clothing</p>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='products.html?filter=accessories'"
+                style="cursor: pointer;">
+                <div class="emoji">⌚</div>
+                <h3>Accessories</h3>
+                <p>Watches, Bags & More</p>
+            </div>
+
+            <div class="category-card" onclick="window.location.href='products.html?filter=appliances'"
+                style="cursor: pointer;">
+                <div class="emoji">🏠</div>
+                <h3>Home Appliances</h3>
+                <p>Kitchen & Home Products</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FULL BANNER -->
+
+    <section class="full-banner">
+
+        <div class="ban">
+            <h1>New Fashion Arrivals</h1>
+            <p>Discover modern style for men & women</p>
+            <a href="products.html">Explore Now</a>
+
+        </div>
+
+    </section>
+
+    <!-- DEAL OF THE DAY SECTION -->
+    <div class="title" style="margin-top: 40px;">
+        <h2>Deal of the Day: Fashion</h2>
+    </div>
+    <section class="products">
+        <div class="product-container" id="dealOfTheDayList">
+        </div>
+    </section>
+
+    <div class="title" style="margin-top: 40px;">
+        <h2>Deal of the Day: Electronics</h2>
+    </div>
+    <section class="products">
+        <div class="product-container" id="dealElectronicsList">
+        </div>
+    </section>
+
+    <!-- DEAL OF THE DAY: ACCESSORIES -->
+    <div class="title" style="margin-top: 40px;">
+        <h2>Deal of the Day: Accessories</h2>
+    </div>
+    <section class="products">
+        <div class="product-container" id="dealAccessoriesList">
+        </div>
+    </section>
+
+    <!-- DEAL OF THE DAY: HOME APPLIANCES -->
+    <div class="title" style="margin-top: 40px;">
+        <h2>Deal of the Day: Home Appliances</h2>
+    </div>
+    <section class="products" style="margin-bottom: 40px;">
+        <div class="product-container" id="dealAppliancesList">
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+
+            <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>ShopEase</h3>
+                <p>Your trusted destination for men's & women's fashion</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop Now</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="products.html?filter=electronics">Electronics</a></li>
+                    <li><a href="products.html?filter=accessories">Accessories</a></li>
+                    <li><a href="products.html?filter=appliances">Home Appliances</a></li>
+                    <li class="has-sub">
+                        <a href="products.html?filter=fashion">Fashion</a>
+                        <ul class="sub-category">
+                            <li><a href="products.html?filter=fashion">Men's</a></li>
+                            <li><a href="products.html?filter=fashion">Women's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ShopEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+
+</html>
