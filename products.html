@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Products</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">🛒 <a href="index.html">ShopEase</a></div>
+        <div class="nav-search">
+            <input type="text" placeholder="Search products..." id="searchInput">
+            <button
+                onclick="window.location.href='products.html?search=' + document.getElementById('searchInput').value"><i
+                    class="fa fa-search"></i></button>
+        </div>
+
+        <div class="nav-right">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="checkout.html">Checkout</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="cart.html">🛒 Cart</a></li>
+            </ul>
+
+            <a href="products.html" class="shop-btn">Shop Now</a>
+            <a href="login.html" class="shop-btn">Login</a>
+
+        </div>
+
+    </nav>
+
+    </div>
+
+
+    <section class="products">
+
+        <h1>Our Products</h1>
+
+        <div id="section-women">
+            <h2>Women's Collection</h2>
+            <div class="product-container" id="productList"></div>
+        </div>
+
+        <div id="section-men">
+            <h2 style="margin-top:40px;">Men's Collection</h2>
+            <div class="product-container" id="menProductList"></div>
+        </div>
+
+        <div id="section-accessories">
+            <h2 style="margin-top:40px;">Accessories Collection</h2>
+            <div class="product-container" id="accessoryProductList"></div>
+        </div>
+
+        <div id="section-electronics">
+            <h2 style="margin-top:40px;">Electronics Collection</h2>
+            <div class="product-container" id="electronicProductList"></div>
+        </div>
+
+        <div id="section-appliances">
+            <h2 style="margin-top:40px;">Home Appliances</h2>
+            <div class="product-container" id="applianceProductList"></div>
+        </div>
+
+    </section>
+
+
+
+
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>ShopEase</h3>
+                <p>Your trusted destination for men's & women's fashion</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop Now</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="products.html?filter=electronics">Electronics</a></li>
+                    <li><a href="products.html?filter=accessories">Accessories</a></li>
+                    <li><a href="products.html?filter=appliances">Home Appliances</a></li>
+                    <li class="has-sub">
+                        <a href="products.html?filter=fashion">Fashion</a>
+                        <ul class="sub-category">
+                            <li><a href="products.html?filter=fashion">Men's</a></li>
+                            <li><a href="products.html?filter=fashion">Women's</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 ShopEase. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+
+</body>
+
+</html>
